@@ -3,10 +3,10 @@
   "name": "boto3",
   "slug": "boto3",
   "summary": "The AWS SDK for Python (Boto3)",
-  "version": "1.44.17",
-  "released": "2026-12-01",
+  "version": "1.44.18",
+  "released": "2026-12-02",
   "first_release": "2014-11-11",
-  "n_releases": 2169,
+  "n_releases": 2170,
   "license": "Apache-2.0",
   "python": ">=3.10",
   "deps": 4,
@@ -618,10 +618,10 @@
   "name": "botocore",
   "slug": "botocore",
   "summary": "Low-level, data-driven core of boto 3.",
-  "version": "1.44.17",
-  "released": "2026-12-01",
+  "version": "1.44.18",
+  "released": "2026-12-02",
   "first_release": "2012-12-21",
-  "n_releases": 2567,
+  "n_releases": 2568,
   "license": "Apache-2.0",
   "python": ">=3.10",
   "deps": 4,
@@ -1877,43 +1877,13 @@
   "rank": 79
  },
  {
-  "name": "ruff",
-  "slug": "ruff",
-  "summary": "An extremely fast Python linter and code formatter, written in Rust.",
-  "version": "0.17.6",
-  "released": "2026-11-19",
-  "first_release": "2022-08-27",
-  "n_releases": 433,
-  "license": "MIT",
-  "python": ">=3.7",
-  "deps": 0,
-  "topics": [
-   "Software Development"
-  ],
-  "tags": [
-   "Software Development :: Quality Assurance"
-  ],
-  "keywords": [
-   "automation",
-   "clippy",
-   "flake8",
-   "pycodestyle",
-   "pyflakes",
-   "pylint"
-  ],
-  "repo": "https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md",
-  "home": "https://docs.astral.sh/ruff",
-  "downloads": 439391056,
-  "rank": 80
- },
- {
   "name": "google-auth",
   "slug": "google-auth",
   "summary": "Google Authentication Library",
-  "version": "2.63.1",
-  "released": "2026-11-21",
+  "version": "2.63.2",
+  "released": "2026-12-02",
   "first_release": "2016-10-10",
-  "n_releases": 211,
+  "n_releases": 212,
   "license": "Apache Software License",
   "python": ">=3.10",
   "deps": 36,
@@ -1932,7 +1902,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth",
   "downloads": 438178965,
-  "rank": 81
+  "rank": 80
  },
  {
   "name": "lxml",
@@ -1957,7 +1927,7 @@
   "repo": "https://github.com/lxml/lxml",
   "home": "https://lxml.de/",
   "downloads": 437957203,
-  "rank": 82
+  "rank": 81
  },
  {
   "name": "trove-classifiers",
@@ -1978,7 +1948,7 @@
   "repo": "https://github.com/pypa/trove-classifiers",
   "home": "https://github.com/pypa/trove-classifiers",
   "downloads": 437865540,
-  "rank": 83
+  "rank": 82
  },
  {
   "name": "jiter",
@@ -2001,7 +1971,7 @@
   "repo": "https://github.com/pydantic/jiter/",
   "home": "https://github.com/pydantic/jiter/",
   "downloads": 437225292,
-  "rank": 84
+  "rank": 83
  },
  {
   "name": "SQLAlchemy",
@@ -2024,7 +1994,7 @@
   "repo": "https://github.com/sqlalchemy/sqlalchemy/discussions",
   "home": "https://www.sqlalchemy.org",
   "downloads": 429137760,
-  "rank": 85
+  "rank": 84
  },
  {
   "name": "scipy",
@@ -2048,7 +2018,7 @@
   "repo": "https://github.com/scipy/scipy/releases",
   "home": "",
   "downloads": 427814466,
-  "rank": 86
+  "rank": 85
  },
  {
   "name": "tenacity",
@@ -2069,7 +2039,7 @@
   "repo": "https://github.com/jd/tenacity",
   "home": "https://github.com/jd/tenacity",
   "downloads": 423650343,
-  "rank": 87
+  "rank": 86
  },
  {
   "name": "hatchling",
@@ -2096,7 +2066,7 @@
   "repo": "https://github.com/pypa/hatch/tree/master/backend",
   "home": "https://hatch.pypa.io/latest/",
   "downloads": 415966957,
-  "rank": 88
+  "rank": 87
  },
  {
   "name": "pyarrow",
@@ -2115,7 +2085,7 @@
   "repo": "https://github.com/apache/arrow/issues",
   "home": "https://arrow.apache.org/",
   "downloads": 415344057,
-  "rank": 89
+  "rank": 88
  },
  {
   "name": "greenlet",
@@ -2142,16 +2112,16 @@
   "repo": "https://github.com/python-greenlet/greenlet/issues",
   "home": "https://greenlet.readthedocs.io",
   "downloads": 412634806,
-  "rank": 90
+  "rank": 89
  },
  {
   "name": "regex",
   "slug": "regex",
   "summary": "Alternative regular expression module, to replace re.",
-  "version": "2026.11.30",
-  "released": "2026-11-30",
+  "version": "2026.12.2",
+  "released": "2026-12-02",
   "first_release": "2010-02-17",
-  "n_releases": 379,
+  "n_releases": 380,
   "license": "Apache-2.0 AND CNRI-Python",
   "python": ">=3.11",
   "deps": 0,
@@ -2169,7 +2139,7 @@
   "repo": "https://github.com/mrabarnett/mrab-regex",
   "home": "https://github.com/mrabarnett/mrab-regex",
   "downloads": 409671632,
-  "rank": 91
+  "rank": 90
  },
  {
   "name": "pyparsing",
@@ -2194,7 +2164,7 @@
   "repo": "https://github.com/pyparsing/pyparsing/",
   "home": "https://github.com/pyparsing/pyparsing/",
   "downloads": 406902657,
-  "rank": 92
+  "rank": 91
  },
  {
   "name": "psutil",
@@ -2254,7 +2224,7 @@
   "repo": "https://github.com/giampaolo/psutil",
   "home": "https://github.com/giampaolo/psutil",
   "downloads": 404620242,
-  "rank": 93
+  "rank": 92
  },
  {
   "name": "pyasn1-modules",
@@ -2278,7 +2248,7 @@
   "repo": "https://github.com/pyasn1/pyasn1-modules/blob/master/CHANGES.txt",
   "home": "https://github.com/pyasn1/pyasn1-modules",
   "downloads": 403218717,
-  "rank": 94
+  "rank": 93
  },
  {
   "name": "zipp",
@@ -2297,7 +2267,7 @@
   "repo": "https://github.com/jaraco/zipp",
   "home": "",
   "downloads": 393877414,
-  "rank": 95
+  "rank": 94
  },
  {
   "name": "openai",
@@ -2318,7 +2288,7 @@
   "repo": "https://github.com/openai/openai-python",
   "home": "https://github.com/openai/openai-python",
   "downloads": 388245457,
-  "rank": 96
+  "rank": 95
  },
  {
   "name": "watchfiles",
@@ -2342,7 +2312,7 @@
   "repo": "https://github.com/samuelcolvin/watchfiles/releases",
   "home": "https://github.com/samuelcolvin/watchfiles",
   "downloads": 387353775,
-  "rank": 97
+  "rank": 96
  },
  {
   "name": "grpcio-status",
@@ -2361,7 +2331,7 @@
   "repo": "",
   "home": "https://grpc.io",
   "downloads": 386097778,
-  "rank": 98
+  "rank": 97
  },
  {
   "name": "importlib-metadata",
@@ -2380,7 +2350,7 @@
   "repo": "https://github.com/python/importlib_metadata",
   "home": "",
   "downloads": 382466548,
-  "rank": 99
+  "rank": 98
  },
  {
   "name": "grpcio",
@@ -2399,7 +2369,7 @@
   "repo": "https://github.com/grpc/grpc/issues",
   "home": "https://grpc.io",
   "downloads": 379956884,
-  "rank": 100
+  "rank": 99
  },
  {
   "name": "openpyxl",
@@ -2418,7 +2388,7 @@
   "repo": "",
   "home": "https://openpyxl.readthedocs.io",
   "downloads": 374304656,
-  "rank": 101
+  "rank": 100
  },
  {
   "name": "et-xmlfile",
@@ -2437,7 +2407,7 @@
   "repo": "",
   "home": "https://foss.heptapod.net/openpyxl/et_xmlfile",
   "downloads": 369263433,
-  "rank": 102
+  "rank": 101
  },
  {
   "name": "wheel",
@@ -2463,7 +2433,7 @@
   "repo": "https://github.com/pypa/wheel/issues",
   "home": "",
   "downloads": 365995204,
-  "rank": 103
+  "rank": 102
  },
  {
   "name": "soupsieve",
@@ -2495,7 +2465,7 @@
   "repo": "https://github.com/facelessuser/soupsieve",
   "home": "https://github.com/facelessuser/soupsieve",
   "downloads": 359923305,
-  "rank": 104
+  "rank": 103
  },
  {
   "name": "sse-starlette",
@@ -2518,7 +2488,7 @@
   "repo": "https://github.com/sysid/sse-starlette",
   "home": "https://github.com/sysid/sse-starlette",
   "downloads": 359869833,
-  "rank": 105
+  "rank": 104
  },
  {
   "name": "opentelemetry-semantic-conventions",
@@ -2537,7 +2507,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-semantic-conventions",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-semantic-conventions",
   "downloads": 352589678,
-  "rank": 106
+  "rank": 105
  },
  {
   "name": "coverage",
@@ -2565,7 +2535,7 @@
   "repo": "https://github.com/coveragepy/coveragepy",
   "home": "https://github.com/coveragepy/coveragepy",
   "downloads": 348426204,
-  "rank": 107
+  "rank": 106
  },
  {
   "name": "opentelemetry-sdk",
@@ -2584,16 +2554,16 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-sdk",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-sdk",
   "downloads": 345323337,
-  "rank": 108
+  "rank": 107
  },
  {
   "name": "google-api-core",
   "slug": "google-api-core",
   "summary": "Google API client core library",
-  "version": "2.44.0",
-  "released": "2026-11-05",
+  "version": "2.45.0",
+  "released": "2026-12-02",
   "first_release": "2017-10-26",
-  "n_releases": 176,
+  "n_releases": 177,
   "license": "Apache Software License",
   "python": ">=3.10",
   "deps": 14,
@@ -2605,7 +2575,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-api-core",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-api-core",
   "downloads": 343159096,
-  "rank": 109
+  "rank": 108
  },
  {
   "name": "mcp",
@@ -2628,7 +2598,7 @@
   "repo": "https://github.com/modelcontextprotocol/python-sdk/issues",
   "home": "https://modelcontextprotocol.io",
   "downloads": 343133208,
-  "rank": 110
+  "rank": 109
  },
  {
   "name": "distro",
@@ -2652,7 +2622,7 @@
   "repo": "https://github.com/python-distro/distro",
   "home": "https://github.com/python-distro/distro",
   "downloads": 335838404,
-  "rank": 111
+  "rank": 110
  },
  {
   "name": "beautifulsoup4",
@@ -2683,7 +2653,7 @@
   "repo": "",
   "home": "https://www.crummy.com/software/BeautifulSoup/bs4/",
   "downloads": 323350250,
-  "rank": 112
+  "rank": 111
  },
  {
   "name": "shellingham",
@@ -2706,7 +2676,7 @@
   "repo": "https://github.com/sarugaku/shellingham",
   "home": "https://github.com/sarugaku/shellingham",
   "downloads": 319860344,
-  "rank": 113
+  "rank": 112
  },
  {
   "name": "mypy-extensions",
@@ -2727,7 +2697,7 @@
   "repo": "https://github.com/python/mypy_extensions",
   "home": "https://github.com/python/mypy_extensions",
   "downloads": 313373005,
-  "rank": 114
+  "rank": 113
  },
  {
   "name": "typer",
@@ -2748,7 +2718,7 @@
   "repo": "https://github.com/fastapi/typer",
   "home": "https://github.com/fastapi/typer",
   "downloads": 310502266,
-  "rank": 115
+  "rank": 114
  },
  {
   "name": "docstring-parser",
@@ -2774,7 +2744,7 @@
   "repo": "https://github.com/rr-/docstring_parser/blob/master/CHANGELOG.md",
   "home": "",
   "downloads": 309230066,
-  "rank": 116
+  "rank": 115
  },
  {
   "name": "dnspython",
@@ -2798,7 +2768,7 @@
   "repo": "https://github.com/rthalley/dnspython/issues",
   "home": "",
   "downloads": 305454786,
-  "rank": 117
+  "rank": 116
  },
  {
   "name": "huggingface-hub",
@@ -2829,7 +2799,7 @@
   "repo": "https://github.com/huggingface/huggingface_hub",
   "home": "https://github.com/huggingface/huggingface_hub",
   "downloads": 300113619,
-  "rank": 118
+  "rank": 117
  },
  {
   "name": "wcwidth",
@@ -2867,7 +2837,7 @@
   "repo": "https://github.com/jquast/wcwidth",
   "home": "https://github.com/jquast/wcwidth",
   "downloads": 298042273,
-  "rank": 119
+  "rank": 118
  },
  {
   "name": "defusedxml",
@@ -2894,7 +2864,7 @@
   "repo": "https://github.com/tiran/defusedxml",
   "home": "https://github.com/tiran/defusedxml",
   "downloads": 296092837,
-  "rank": 120
+  "rank": 119
  },
  {
   "name": "editables",
@@ -2916,7 +2886,7 @@
   "repo": "https://github.com/pfmoore/editables",
   "home": "",
   "downloads": 295369637,
-  "rank": 121
+  "rank": 120
  },
  {
   "name": "networkx",
@@ -2951,7 +2921,7 @@
   "repo": "https://github.com/networkx/networkx/issues",
   "home": "https://networkx.org/",
   "downloads": 294195813,
-  "rank": 122
+  "rank": 121
  },
  {
   "name": "colorama",
@@ -2983,7 +2953,7 @@
   "repo": "https://github.com/tartley/colorama",
   "home": "https://github.com/tartley/colorama",
   "downloads": 293063818,
-  "rank": 123
+  "rank": 122
  },
  {
   "name": "uvloop",
@@ -3009,7 +2979,7 @@
   "repo": "https://github.com/MagicStack/uvloop",
   "home": "",
   "downloads": 292668995,
-  "rank": 124
+  "rank": 123
  },
  {
   "name": "cachetools",
@@ -3030,7 +3000,7 @@
   "repo": "https://github.com/tkem/cachetools/blob/master/CHANGELOG.rst",
   "home": "https://github.com/tkem/cachetools/",
   "downloads": 292297968,
-  "rank": 125
+  "rank": 124
  },
  {
   "name": "opentelemetry-proto",
@@ -3049,30 +3019,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-proto",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-proto",
   "downloads": 288041098,
-  "rank": 126
- },
- {
-  "name": "pytest-asyncio",
-  "slug": "pytest-asyncio",
-  "summary": "Pytest support for asyncio",
-  "version": "1.5.0",
-  "released": "2026-11-12",
-  "first_release": "2015-04-11",
-  "n_releases": 80,
-  "license": "Apache-2.0",
-  "python": ">=3.10",
-  "deps": 8,
-  "topics": [
-   "Software Development"
-  ],
-  "tags": [
-   "Software Development :: Testing"
-  ],
-  "keywords": [],
-  "repo": "https://github.com/pytest-dev/pytest-asyncio/issues",
-  "home": "https://github.com/pytest-dev/pytest-asyncio",
-  "downloads": 287567215,
-  "rank": 127
+  "rank": 125
  },
  {
   "name": "proto-plus",
@@ -3095,7 +3042,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/proto-plus",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/proto-plus",
   "downloads": 284027257,
-  "rank": 128
+  "rank": 126
  },
  {
   "name": "httptools",
@@ -3114,7 +3061,7 @@
   "repo": "https://github.com/MagicStack/httptools",
   "home": "https://github.com/MagicStack/httptools",
   "downloads": 282252082,
-  "rank": 129
+  "rank": 127
  },
  {
   "name": "fonttools",
@@ -3140,7 +3087,7 @@
   "repo": "http://github.com/fonttools/fonttools",
   "home": "http://github.com/fonttools/fonttools",
   "downloads": 276851112,
-  "rank": 130
+  "rank": 128
  },
  {
   "name": "requests-oauthlib",
@@ -3159,7 +3106,7 @@
   "repo": "https://github.com/requests/requests-oauthlib",
   "home": "https://github.com/requests/requests-oauthlib",
   "downloads": 266299456,
-  "rank": 131
+  "rank": 129
  },
  {
   "name": "oauthlib",
@@ -3180,7 +3127,7 @@
   "repo": "https://github.com/oauthlib/oauthlib/blob/master/CHANGELOG.rst",
   "home": "https://github.com/oauthlib/oauthlib",
   "downloads": 263276049,
-  "rank": 132
+  "rank": 130
  },
  {
   "name": "opentelemetry-exporter-otlp-proto-common",
@@ -3199,7 +3146,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-common",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-common",
   "downloads": 262241832,
-  "rank": 133
+  "rank": 131
  },
  {
   "name": "more-itertools",
@@ -3229,38 +3176,7 @@
   "repo": "https://github.com/more-itertools/more-itertools",
   "home": "https://github.com/more-itertools/more-itertools",
   "downloads": 257969509,
-  "rank": 134
- },
- {
-  "name": "pytest-cov",
-  "slug": "pytest-cov",
-  "summary": "Pytest plugin for measuring coverage.",
-  "version": "7.1.0",
-  "released": "2026-03-21",
-  "first_release": "2010-04-25",
-  "n_releases": 54,
-  "license": "MIT",
-  "python": ">=3.9",
-  "deps": 6,
-  "topics": [
-   "Software Development",
-   "Utilities"
-  ],
-  "tags": [
-   "Software Development :: Testing"
-  ],
-  "keywords": [
-   "cover",
-   "coverage",
-   "distributed",
-   "parallel",
-   "py.test",
-   "pytest"
-  ],
-  "repo": "https://github.com/pytest-dev/pytest-cov/issues",
-  "home": "",
-  "downloads": 257244383,
-  "rank": 135
+  "rank": 132
  },
  {
   "name": "tomli",
@@ -3283,7 +3199,7 @@
   "repo": "https://github.com/hukkin/tomli/blob/master/CHANGELOG.md",
   "home": "https://github.com/hukkin/tomli",
   "downloads": 256037660,
-  "rank": 136
+  "rank": 133
  },
  {
   "name": "Werkzeug",
@@ -3310,7 +3226,7 @@
   "repo": "https://github.com/pallets/werkzeug/",
   "home": "",
   "downloads": 254319644,
-  "rank": 137
+  "rank": 134
  },
  {
   "name": "redis",
@@ -3333,7 +3249,7 @@
   "repo": "https://github.com/redis/redis-py/releases",
   "home": "https://github.com/redis/redis-py",
   "downloads": 252908664,
-  "rank": 138
+  "rank": 135
  },
  {
   "name": "hf-xet",
@@ -3356,7 +3272,7 @@
   "repo": "https://github.com/huggingface/xet-core",
   "home": "https://github.com/huggingface/xet-core",
   "downloads": 252498019,
-  "rank": 139
+  "rank": 136
  },
  {
   "name": "virtualenv",
@@ -3384,7 +3300,7 @@
   "repo": "https://github.com/sponsors/gaborbernat",
   "home": "https://github.com/pypa/virtualenv",
   "downloads": 251777125,
-  "rank": 140
+  "rank": 137
  },
  {
   "name": "sortedcontainers",
@@ -3403,7 +3319,7 @@
   "repo": "",
   "home": "http://www.grantjenks.com/docs/sortedcontainers/",
   "downloads": 250314938,
-  "rank": 141
+  "rank": 138
  },
  {
   "name": "s3fs",
@@ -3424,7 +3340,7 @@
   "repo": "http://github.com/fsspec/s3fs/",
   "home": "http://github.com/fsspec/s3fs/",
   "downloads": 248304292,
-  "rank": 142
+  "rank": 139
  },
  {
   "name": "exceptiongroup",
@@ -3443,7 +3359,7 @@
   "repo": "https://github.com/agronholm/exceptiongroup/blob/main/CHANGES.rst",
   "home": "",
   "downloads": 242305465,
-  "rank": 143
+  "rank": 140
  },
  {
   "name": "Mako",
@@ -3466,7 +3382,7 @@
   "repo": "https://github.com/sqlalchemy/mako",
   "home": "https://www.makotemplates.org/",
   "downloads": 240518767,
-  "rank": 144
+  "rank": 141
  },
  {
   "name": "alembic",
@@ -3489,7 +3405,7 @@
   "repo": "https://github.com/sqlalchemy/alembic/issues/",
   "home": "https://alembic.sqlalchemy.org",
   "downloads": 238325124,
-  "rank": 145
+  "rank": 142
  },
  {
   "name": "msgpack",
@@ -3518,7 +3434,7 @@
   "repo": "https://github.com/msgpack/msgpack-python/blob/main/CHANGELOG.md",
   "home": "https://msgpack.org/",
   "downloads": 234833285,
-  "rank": 146
+  "rank": 143
  },
  {
   "name": "opentelemetry-exporter-otlp-proto-http",
@@ -3537,7 +3453,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-http",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-http",
   "downloads": 234245259,
-  "rank": 147
+  "rank": 144
  },
  {
   "name": "psycopg2-binary",
@@ -3562,7 +3478,7 @@
   "repo": "https://github.com/psycopg/psycopg2",
   "home": "https://psycopg.org/",
   "downloads": 234117762,
-  "rank": 148
+  "rank": 145
  },
  {
   "name": "cloudpickle",
@@ -3588,7 +3504,7 @@
   "repo": "https://github.com/cloudpipe/cloudpickle",
   "home": "https://github.com/cloudpipe/cloudpickle",
   "downloads": 233520225,
-  "rank": 149
+  "rank": 146
  },
  {
   "name": "distlib",
@@ -3609,7 +3525,7 @@
   "repo": "https://github.com/pypa/distlib",
   "home": "https://github.com/pypa/distlib",
   "downloads": 233358530,
-  "rank": 150
+  "rank": 147
  },
  {
   "name": "psycopg",
@@ -3634,7 +3550,7 @@
   "repo": "https://github.com/psycopg/psycopg",
   "home": "https://psycopg.org/",
   "downloads": 230248498,
-  "rank": 151
+  "rank": 148
  },
  {
   "name": "tiktoken",
@@ -3653,7 +3569,7 @@
   "repo": "https://github.com/openai/tiktoken/blob/main/CHANGELOG.md",
   "home": "",
   "downloads": 230045351,
-  "rank": 152
+  "rank": 149
  },
  {
   "name": "threadpoolctl",
@@ -3674,7 +3590,7 @@
   "repo": "https://github.com/joblib/threadpoolctl",
   "home": "",
   "downloads": 229482833,
-  "rank": 153
+  "rank": 150
  },
  {
   "name": "tabulate",
@@ -3695,7 +3611,7 @@
   "repo": "https://github.com/astanin/python-tabulate",
   "home": "https://github.com/astanin/python-tabulate",
   "downloads": 226642063,
-  "rank": 154
+  "rank": 151
  },
  {
   "name": "orjson",
@@ -3714,7 +3630,7 @@
   "repo": "https://github.com/ijl/orjson/blob/master/CHANGELOG.md",
   "home": "",
   "downloads": 226405124,
-  "rank": 155
+  "rank": 152
  },
  {
   "name": "tokenizers",
@@ -3744,7 +3660,7 @@
   "repo": "https://github.com/huggingface/tokenizers",
   "home": "https://github.com/huggingface/tokenizers",
   "downloads": 226031914,
-  "rank": 156
+  "rank": 153
  },
  {
   "name": "psycopg-binary",
@@ -3769,7 +3685,7 @@
   "repo": "https://github.com/psycopg/psycopg",
   "home": "https://psycopg.org/",
   "downloads": 225801099,
-  "rank": 157
+  "rank": 154
  },
  {
   "name": "scikit-learn",
@@ -3793,7 +3709,7 @@
   "repo": "https://github.com/scikit-learn/scikit-learn",
   "home": "",
   "downloads": 225320105,
-  "rank": 158
+  "rank": 155
  },
  {
   "name": "execnet",
@@ -3818,7 +3734,7 @@
   "repo": "",
   "home": "https://execnet.readthedocs.io/en/latest/",
   "downloads": 224790932,
-  "rank": 159
+  "rank": 156
  },
  {
   "name": "pytest-xdist",
@@ -3843,7 +3759,7 @@
   "repo": "https://github.com/pytest-dev/pytest-xdist",
   "home": "https://github.com/pytest-dev/pytest-xdist",
   "downloads": 224112554,
-  "rank": 160
+  "rank": 157
  },
  {
   "name": "prompt_toolkit",
@@ -3864,7 +3780,7 @@
   "repo": "https://github.com/prompt-toolkit/python-prompt-toolkit",
   "home": "https://github.com/prompt-toolkit/python-prompt-toolkit",
   "downloads": 222445006,
-  "rank": 161
+  "rank": 158
  },
  {
   "name": "pypdf",
@@ -3885,7 +3801,7 @@
   "repo": "https://github.com/py-pdf/pypdf/issues",
   "home": "",
   "downloads": 221012293,
-  "rank": 162
+  "rank": 159
  },
  {
   "name": "itsdangerous",
@@ -3904,7 +3820,7 @@
   "repo": "https://github.com/pallets/itsdangerous/",
   "home": "",
   "downloads": 220995926,
-  "rank": 163
+  "rank": 160
  },
  {
   "name": "email-validator",
@@ -3929,7 +3845,7 @@
   "repo": "https://github.com/JoshData/python-email-validator",
   "home": "https://github.com/JoshData/python-email-validator",
   "downloads": 220545461,
-  "rank": 164
+  "rank": 161
  },
  {
   "name": "requests-toolbelt",
@@ -3948,7 +3864,7 @@
   "repo": "https://github.com/requests/toolbelt/blob/master/HISTORY.rst",
   "home": "https://toolbelt.readthedocs.io/",
   "downloads": 219693500,
-  "rank": 165
+  "rank": 162
  },
  {
   "name": "anthropic",
@@ -3969,7 +3885,7 @@
   "repo": "https://github.com/anthropics/anthropic-sdk-python",
   "home": "https://github.com/anthropics/anthropic-sdk-python",
   "downloads": 211979123,
-  "rank": 166
+  "rank": 163
  },
  {
   "name": "joblib",
@@ -3994,7 +3910,7 @@
   "repo": "https://github.com/joblib/joblib",
   "home": "https://joblib.readthedocs.io",
   "downloads": 208929635,
-  "rank": 167
+  "rank": 164
  },
  {
   "name": "httpx-sse",
@@ -4013,7 +3929,7 @@
   "repo": "https://github.com/florimondmanca/httpx-sse",
   "home": "https://github.com/florimondmanca/httpx-sse",
   "downloads": 208295878,
-  "rank": 168
+  "rank": 165
  },
  {
   "name": "uv",
@@ -4040,7 +3956,7 @@
   "repo": "https://github.com/astral-sh/uv/blob/main/CHANGELOG.md",
   "home": "https://pypi.org/project/uv/",
   "downloads": 208136387,
-  "rank": 169
+  "rank": 166
  },
  {
   "name": "matplotlib",
@@ -4063,7 +3979,7 @@
   "repo": "https://github.com/matplotlib/matplotlib/issues",
   "home": "https://matplotlib.org",
   "downloads": 205245838,
-  "rank": 170
+  "rank": 167
  },
  {
   "name": "mypy",
@@ -4084,7 +4000,7 @@
   "repo": "https://github.com/python/mypy/blob/master/CHANGELOG.md",
   "home": "https://www.mypy-lang.org/",
   "downloads": 203866367,
-  "rank": 171
+  "rank": 168
  },
  {
   "name": "hpack",
@@ -4103,7 +4019,7 @@
   "repo": "https://github.com/python-hyper/hpack/issues",
   "home": "https://github.com/python-hyper/hpack/",
   "downloads": 201146811,
-  "rank": 172
+  "rank": 169
  },
  {
   "name": "h2",
@@ -4122,7 +4038,7 @@
   "repo": "https://github.com/python-hyper/h2/issues",
   "home": "https://github.com/python-hyper/h2/",
   "downloads": 201138653,
-  "rank": 173
+  "rank": 170
  },
  {
   "name": "isodate",
@@ -4144,7 +4060,7 @@
   "repo": "https://github.com/gweis/isodate/",
   "home": "https://github.com/gweis/isodate/",
   "downloads": 201049159,
-  "rank": 174
+  "rank": 171
  },
  {
   "name": "hyperframe",
@@ -4163,7 +4079,7 @@
   "repo": "https://github.com/python-hyper/hyperframe/issues",
   "home": "https://github.com/python-hyper/hyperframe/",
   "downloads": 199768502,
-  "rank": 175
+  "rank": 172
  },
  {
   "name": "python-discovery",
@@ -4188,7 +4104,7 @@
   "repo": "https://github.com/tox-dev/python-discovery/blob/main/docs/changelog.rst",
   "home": "https://github.com/tox-dev/python-discovery",
   "downloads": 196140521,
-  "rank": 176
+  "rank": 173
  },
  {
   "name": "zstandard",
@@ -4211,7 +4127,7 @@
   "repo": "https://github.com/indygreg/python-zstandard",
   "home": "https://github.com/indygreg/python-zstandard",
   "downloads": 193684489,
-  "rank": 177
+  "rank": 174
  },
  {
   "name": "kiwisolver",
@@ -4230,7 +4146,7 @@
   "repo": "https://github.com/nucleic/kiwi/blob/main/releasenotes.rst",
   "home": "",
   "downloads": 193601025,
-  "rank": 178
+  "rank": 175
  },
  {
   "name": "nodeenv",
@@ -4251,7 +4167,7 @@
   "repo": "https://github.com/ekalinin/nodeenv",
   "home": "https://github.com/ekalinin/nodeenv",
   "downloads": 193339248,
-  "rank": 179
+  "rank": 176
  },
  {
   "name": "tzlocal",
@@ -4272,7 +4188,7 @@
   "repo": "https://github.com/regebro/tzlocal/blob/master/CHANGES.txt",
   "home": "",
   "downloads": 189049471,
-  "rank": 180
+  "rank": 177
  },
  {
   "name": "pymupdf",
@@ -4297,7 +4213,7 @@
   "repo": "https://github.com/pymupdf/pymupdf",
   "home": "",
   "downloads": 188113291,
-  "rank": 181
+  "rank": 178
  },
  {
   "name": "xlsxwriter",
@@ -4316,7 +4232,7 @@
   "repo": "https://github.com/jmcnamara/XlsxWriter/blob/main/Changes",
   "home": "https://github.com/jmcnamara/XlsxWriter",
   "downloads": 187066437,
-  "rank": 182
+  "rank": 179
  },
  {
   "name": "rsa",
@@ -4339,7 +4255,7 @@
   "repo": "https://github.com/sybrenstuvel/python-rsa",
   "home": "https://stuvel.eu/rsa",
   "downloads": 186401483,
-  "rank": 183
+  "rank": 180
  },
  {
   "name": "contourpy",
@@ -4364,7 +4280,7 @@
   "repo": "https://github.com/contourpy/contourpy",
   "home": "https://github.com/contourpy/contourpy",
   "downloads": 185766672,
-  "rank": 184
+  "rank": 181
  },
  {
   "name": "azure-core",
@@ -4386,7 +4302,7 @@
   "repo": "https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/core/azure-core",
   "home": "",
   "downloads": 185553378,
-  "rank": 185
+  "rank": 182
  },
  {
   "name": "Flask",
@@ -4412,7 +4328,7 @@
   "repo": "https://github.com/pallets/flask/",
   "home": "",
   "downloads": 185312815,
-  "rank": 186
+  "rank": 183
  },
  {
   "name": "opentelemetry-instrumentation",
@@ -4431,7 +4347,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/opentelemetry-instrumentation",
   "home": "https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/opentelemetry-instrumentation",
   "downloads": 183385018,
-  "rank": 187
+  "rank": 184
  },
  {
   "name": "google-cloud-core",
@@ -4452,7 +4368,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core",
   "downloads": 181115131,
-  "rank": 188
+  "rank": 185
  },
  {
   "name": "cycler",
@@ -4474,7 +4390,7 @@
   "repo": "https://github.com/matplotlib/cycler",
   "home": "",
   "downloads": 180364649,
-  "rank": 189
+  "rank": 186
  },
  {
   "name": "ruamel.yaml",
@@ -4507,7 +4423,7 @@
   "repo": "",
   "home": "",
   "downloads": 179636282,
-  "rank": 190
+  "rank": 187
  },
  {
   "name": "pyOpenSSL",
@@ -4533,7 +4449,7 @@
   "repo": "https://github.com/pyca/pyopenssl",
   "home": "https://pyopenssl.org/",
   "downloads": 179413563,
-  "rank": 191
+  "rank": 188
  },
  {
   "name": "blinker",
@@ -4552,7 +4468,7 @@
   "repo": "https://github.com/pallets-eco/blinker/",
   "home": "",
   "downloads": 179088915,
-  "rank": 192
+  "rank": 189
  },
  {
   "name": "sympy",
@@ -4580,7 +4496,7 @@
   "repo": "https://github.com/sympy/sympy",
   "home": "https://sympy.org",
   "downloads": 178228076,
-  "rank": 193
+  "rank": 190
  },
  {
   "name": "websocket-client",
@@ -4605,7 +4521,7 @@
   "repo": "https://github.com/websocket-client/websocket-client/releases",
   "home": "https://github.com/websocket-client/websocket-client",
   "downloads": 176695438,
-  "rank": 194
+  "rank": 191
  },
  {
   "name": "msal",
@@ -4624,7 +4540,7 @@
   "repo": "https://github.com/AzureAD/microsoft-authentication-library-for-python/releases",
   "home": "https://github.com/AzureAD/microsoft-authentication-library-for-python",
   "downloads": 175082431,
-  "rank": 195
+  "rank": 192
  },
  {
   "name": "mpmath",
@@ -4648,7 +4564,7 @@
   "repo": "https://github.com/mpmath/mpmath/issues",
   "home": "https://mpmath.org/",
   "downloads": 174469210,
-  "rank": 196
+  "rank": 193
  },
  {
   "name": "prometheus-client",
@@ -4676,7 +4592,7 @@
   "repo": "https://github.com/prometheus/client_python",
   "home": "https://github.com/prometheus/client_python",
   "downloads": 174235745,
-  "rank": 197
+  "rank": 194
  },
  {
   "name": "librt",
@@ -4697,7 +4613,7 @@
   "repo": "https://github.com/mypyc/librt",
   "home": "https://github.com/mypyc/librt",
   "downloads": 171537491,
-  "rank": 198
+  "rank": 195
  },
  {
   "name": "bcrypt",
@@ -4716,7 +4632,7 @@
   "repo": "https://github.com/pyca/bcrypt/blob/main/CHANGELOG.rst",
   "home": "",
   "downloads": 170939471,
-  "rank": 199
+  "rank": 196
  },
  {
   "name": "google-crc32c",
@@ -4735,7 +4651,7 @@
   "repo": "https://github.com/googleapis/python-crc32c",
   "home": "https://github.com/googleapis/python-crc32c",
   "downloads": 168449492,
-  "rank": 200
+  "rank": 197
  },
  {
   "name": "PyNaCl",
@@ -4754,7 +4670,7 @@
   "repo": "https://github.com/pyca/pynacl/issues",
   "home": "https://github.com/pyca/pynacl/",
   "downloads": 167453764,
-  "rank": 201
+  "rank": 198
  },
  {
   "name": "jsonpointer",
@@ -4776,19 +4692,19 @@
   "repo": "https://github.com/stefankoegl/python-json-pointer",
   "home": "https://github.com/stefankoegl/python-json-pointer",
   "downloads": 166278090,
-  "rank": 202
+  "rank": 199
  },
  {
   "name": "google-genai",
   "slug": "google-genai",
   "summary": "GenAI Python SDK",
-  "version": "3.6.1",
-  "released": "2026-11-18",
+  "version": "3.7.0",
+  "released": "2026-12-02",
   "first_release": "2024-12-10",
-  "n_releases": 142,
+  "n_releases": 143,
   "license": "Apache-2.0",
   "python": ">=3.11",
-  "deps": 21,
+  "deps": 22,
   "topics": [
    "Internet",
    "Software Development"
@@ -4798,7 +4714,7 @@
   "repo": "https://github.com/googleapis/python-genai",
   "home": "https://github.com/googleapis/python-genai",
   "downloads": 165621844,
-  "rank": 203
+  "rank": 200
  },
  {
   "name": "google-cloud-storage",
@@ -4819,7 +4735,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage",
   "downloads": 164242357,
-  "rank": 204
+  "rank": 201
  },
  {
   "name": "narwhals",
@@ -4847,7 +4763,7 @@
   "repo": "https://github.com/narwhals-dev/narwhals/issues",
   "home": "https://github.com/narwhals-dev/narwhals",
   "downloads": 163531294,
-  "rank": 205
+  "rank": 202
  },
  {
   "name": "chardet",
@@ -4877,7 +4793,7 @@
   "repo": "https://github.com/chardet/chardet/issues",
   "home": "https://github.com/chardet/chardet",
   "downloads": 162162142,
-  "rank": 206
+  "rank": 203
  },
  {
   "name": "google-cloud-bigquery",
@@ -4898,7 +4814,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-bigquery",
   "home": "",
   "downloads": 161910343,
-  "rank": 207
+  "rank": 204
  },
  {
   "name": "jaraco.functools",
@@ -4917,7 +4833,7 @@
   "repo": "https://github.com/jaraco/jaraco.functools",
   "home": "",
   "downloads": 161401653,
-  "rank": 208
+  "rank": 205
  },
  {
   "name": "google-resumable-media",
@@ -4938,7 +4854,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-resumable-media",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-resumable-media",
   "downloads": 159964680,
-  "rank": 209
+  "rank": 206
  },
  {
   "name": "keyring",
@@ -4957,7 +4873,7 @@
   "repo": "https://github.com/jaraco/keyring",
   "home": "",
   "downloads": 159712254,
-  "rank": 210
+  "rank": 207
  },
  {
   "name": "onnxruntime",
@@ -4987,7 +4903,7 @@
   "repo": "https://github.com/microsoft/onnxruntime/tags",
   "home": "https://onnxruntime.ai",
   "downloads": 159097686,
-  "rank": 211
+  "rank": 208
  },
  {
   "name": "xxhash",
@@ -5006,7 +4922,7 @@
   "repo": "https://github.com/ifduyue/python-xxhash",
   "home": "https://github.com/ifduyue/python-xxhash",
   "downloads": 159059337,
-  "rank": 212
+  "rank": 209
  },
  {
   "name": "flatbuffers",
@@ -5027,7 +4943,7 @@
   "repo": "https://github.com/google/flatbuffers",
   "home": "https://google.github.io/flatbuffers/",
   "downloads": 158679753,
-  "rank": 213
+  "rank": 210
  },
  {
   "name": "langchain-core",
@@ -5051,7 +4967,7 @@
   "repo": "https://github.com/langchain-ai/langchain/releases?q=%22langchain-core%3D%3D1%22",
   "home": "https://docs.langchain.com/",
   "downloads": 158033718,
-  "rank": 214
+  "rank": 211
  },
  {
   "name": "jaraco.classes",
@@ -5070,7 +4986,7 @@
   "repo": "https://github.com/jaraco/jaraco.classes",
   "home": "https://github.com/jaraco/jaraco.classes",
   "downloads": 156361877,
-  "rank": 215
+  "rank": 212
  },
  {
   "name": "langchain",
@@ -5094,7 +5010,7 @@
   "repo": "https://github.com/langchain-ai/langchain/releases?q=tag%3A%22langchain%3D%3D1%22",
   "home": "https://docs.langchain.com/",
   "downloads": 155895844,
-  "rank": 216
+  "rank": 213
  },
  {
   "name": "docker",
@@ -5116,16 +5032,16 @@
   "repo": "https://github.com/docker/docker-py",
   "home": "https://github.com/docker/docker-py",
   "downloads": 155184148,
-  "rank": 217
+  "rank": 214
  },
  {
   "name": "Authlib",
   "slug": "authlib",
   "summary": "The ultimate Python library in building OAuth and OpenID Connect servers and clients.",
-  "version": "1.9.10",
-  "released": "2026-11-20",
+  "version": "1.9.11",
+  "released": "2026-12-02",
   "first_release": "2017-11-18",
-  "n_releases": 76,
+  "n_releases": 77,
   "license": "BSD License",
   "python": ">=3.10",
   "deps": 2,
@@ -5143,7 +5059,7 @@
   "repo": "https://github.com/sponsors/lepture",
   "home": "",
   "downloads": 154510346,
-  "rank": 218
+  "rank": 215
  },
  {
   "name": "jeepney",
@@ -5166,7 +5082,7 @@
   "repo": "https://gitlab.com/takluyver/jeepney",
   "home": "",
   "downloads": 154470975,
-  "rank": 219
+  "rank": 216
  },
  {
   "name": "asgiref",
@@ -5189,7 +5105,7 @@
   "repo": "https://github.com/django/asgiref/blob/master/CHANGELOG.txt",
   "home": "https://github.com/django/asgiref/",
   "downloads": 153704939,
-  "rank": 220
+  "rank": 217
  },
  {
   "name": "dill",
@@ -5213,7 +5129,7 @@
   "repo": "https://github.com/uqfoundation/dill/issues",
   "home": "https://github.com/uqfoundation/dill",
   "downloads": 153513648,
-  "rank": 221
+  "rank": 218
  },
  {
   "name": "identify",
@@ -5232,7 +5148,7 @@
   "repo": "https://github.com/pre-commit/identify",
   "home": "https://github.com/pre-commit/identify",
   "downloads": 153020510,
-  "rank": 222
+  "rank": 219
  },
  {
   "name": "decorator",
@@ -5256,7 +5172,7 @@
   "repo": "https://github.com/micheles/decorator",
   "home": "https://github.com/micheles/decorator",
   "downloads": 152887383,
-  "rank": 223
+  "rank": 220
  },
  {
   "name": "SecretStorage",
@@ -5280,7 +5196,7 @@
   "repo": "https://github.com/mitya57/secretstorage",
   "home": "https://github.com/mitya57/secretstorage",
   "downloads": 152022366,
-  "rank": 224
+  "rank": 221
  },
  {
   "name": "jaraco.context",
@@ -5299,7 +5215,7 @@
   "repo": "https://github.com/jaraco/jaraco.context",
   "home": "",
   "downloads": 151940754,
-  "rank": 225
+  "rank": 222
  },
  {
   "name": "pre-commit",
@@ -5318,7 +5234,7 @@
   "repo": "https://github.com/pre-commit/pre-commit",
   "home": "https://github.com/pre-commit/pre-commit",
   "downloads": 151825088,
-  "rank": 226
+  "rank": 223
  },
  {
   "name": "sentry-sdk",
@@ -5339,7 +5255,7 @@
   "repo": "https://github.com/getsentry/sentry-python/blob/master/CHANGELOG.md",
   "home": "https://github.com/getsentry/sentry-python",
   "downloads": 151807263,
-  "rank": 227
+  "rank": 224
  },
  {
   "name": "asyncpg",
@@ -5365,7 +5281,7 @@
   "repo": "https://github.com/MagicStack/asyncpg",
   "home": "",
   "downloads": 149864487,
-  "rank": 228
+  "rank": 225
  },
  {
   "name": "grpcio-tools",
@@ -5384,7 +5300,7 @@
   "repo": "https://github.com/grpc/grpc/issues",
   "home": "https://grpc.io",
   "downloads": 149766579,
-  "rank": 229
+  "rank": 226
  },
  {
   "name": "cfgv",
@@ -5403,7 +5319,7 @@
   "repo": "https://github.com/asottile/cfgv",
   "home": "https://github.com/asottile/cfgv",
   "downloads": 149628249,
-  "rank": 230
+  "rank": 227
  },
  {
   "name": "mcp-types",
@@ -5426,7 +5342,7 @@
   "repo": "https://github.com/modelcontextprotocol/python-sdk/issues",
   "home": "https://modelcontextprotocol.io",
   "downloads": 148857144,
-  "rank": 231
+  "rank": 228
  },
  {
   "name": "webencodings",
@@ -5452,7 +5368,7 @@
   "repo": "https://github.com/CourtBouillon/webencodings/releases",
   "home": "https://github.com/CourtBouillon/webencodings",
   "downloads": 146604070,
-  "rank": 232
+  "rank": 229
  },
  {
   "name": "Deprecated",
@@ -5480,7 +5396,7 @@
   "repo": "https://github.com/laurent-laporte-pro/deprecated/issues",
   "home": "https://github.com/laurent-laporte-pro/deprecated",
   "downloads": 146603305,
-  "rank": 233
+  "rank": 230
  },
  {
   "name": "joserfc",
@@ -5504,7 +5420,7 @@
   "repo": "https://github.com/sponsors/authlib",
   "home": "",
   "downloads": 146456163,
-  "rank": 234
+  "rank": 231
  },
  {
   "name": "python-docx",
@@ -5533,7 +5449,7 @@
   "repo": "https://github.com/python-openxml/python-docx/blob/master/HISTORY.rst",
   "home": "https://github.com/python-openxml/python-docx",
   "downloads": 145758460,
-  "rank": 235
+  "rank": 232
  },
  {
   "name": "traitlets",
@@ -5557,7 +5473,7 @@
   "repo": "https://github.com/ipython/traitlets",
   "home": "https://github.com/ipython/traitlets",
   "downloads": 145444073,
-  "rank": 236
+  "rank": 233
  },
  {
   "name": "toml",
@@ -5576,7 +5492,7 @@
   "repo": "https://github.com/uiri/toml",
   "home": "https://github.com/uiri/toml",
   "downloads": 143608887,
-  "rank": 237
+  "rank": 234
  },
  {
   "name": "backoff",
@@ -5605,7 +5521,7 @@
   "repo": "https://github.com/litl/backoff",
   "home": "https://github.com/litl/backoff",
   "downloads": 143544992,
-  "rank": 238
+  "rank": 235
  },
  {
   "name": "opentelemetry-util-http",
@@ -5624,7 +5540,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/util/opentelemetry-util-http",
   "home": "https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/util/opentelemetry-util-http",
   "downloads": 142676112,
-  "rank": 239
+  "rank": 236
  },
  {
   "name": "GitPython",
@@ -5645,7 +5561,7 @@
   "repo": "https://github.com/gitpython-developers/GitPython/blob/main/doc/source/changes.rst",
   "home": "",
   "downloads": 142481778,
-  "rank": 240
+  "rank": 237
  },
  {
   "name": "azure-identity",
@@ -5667,7 +5583,7 @@
   "repo": "https://github.com/Azure/azure-sdk-for-python",
   "home": "",
   "downloads": 141903263,
-  "rank": 241
+  "rank": 238
  },
  {
   "name": "RapidFuzz",
@@ -5686,7 +5602,7 @@
   "repo": "https://github.com/rapidfuzz/RapidFuzz/blob/main/CHANGELOG.rst",
   "home": "https://github.com/rapidfuzz/RapidFuzz",
   "downloads": 141832528,
-  "rank": 242
+  "rank": 239
  },
  {
   "name": "ptyprocess",
@@ -5709,7 +5625,7 @@
   "repo": "https://github.com/pexpect/ptyprocess",
   "home": "https://github.com/pexpect/ptyprocess",
   "downloads": 140447616,
-  "rank": 243
+  "rank": 240
  },
  {
   "name": "playwright",
@@ -5734,7 +5650,7 @@
   "repo": "https://github.com/microsoft/playwright-python/releases",
   "home": "",
   "downloads": 140386176,
-  "rank": 244
+  "rank": 241
  },
  {
   "name": "docutils",
@@ -5771,7 +5687,7 @@
   "repo": "",
   "home": "https://docutils.sourceforge.io",
   "downloads": 139367128,
-  "rank": 245
+  "rank": 242
  },
  {
   "name": "uritemplate",
@@ -5795,7 +5711,7 @@
   "repo": "https://github.com/python-hyper/uritemplate",
   "home": "https://uritemplate.readthedocs.org",
   "downloads": 138900503,
-  "rank": 246
+  "rank": 243
  },
  {
   "name": "asn1crypto",
@@ -5826,7 +5742,7 @@
   "repo": "https://github.com/wbond/asn1crypto",
   "home": "https://github.com/wbond/asn1crypto",
   "downloads": 138828313,
-  "rank": 247
+  "rank": 244
  },
  {
   "name": "jsonpatch",
@@ -5848,7 +5764,7 @@
   "repo": "https://github.com/stefankoegl/python-json-patch",
   "home": "https://github.com/stefankoegl/python-json-patch",
   "downloads": 138305984,
-  "rank": 248
+  "rank": 245
  },
  {
   "name": "smmap",
@@ -5867,7 +5783,7 @@
   "repo": "https://github.com/gitpython-developers/smmap",
   "home": "https://github.com/gitpython-developers/smmap",
   "downloads": 136262434,
-  "rank": 249
+  "rank": 246
  },
  {
   "name": "msal-extensions",
@@ -5886,7 +5802,7 @@
   "repo": "https://github.com/AzureAD/microsoft-authentication-extensions-for-python/releases",
   "home": "",
   "downloads": 135632793,
-  "rank": 250
+  "rank": 247
  },
  {
   "name": "aiofiles",
@@ -5905,7 +5821,7 @@
   "repo": "https://github.com/Tinche/aiofiles/issues",
   "home": "",
   "downloads": 135029999,
-  "rank": 251
+  "rank": 248
  },
  {
   "name": "gitdb",
@@ -5924,7 +5840,7 @@
   "repo": "https://github.com/gitpython-developers/gitdb",
   "home": "https://github.com/gitpython-developers/gitdb",
   "downloads": 134908724,
-  "rank": 252
+  "rank": 249
  },
  {
   "name": "pexpect",
@@ -5955,7 +5871,7 @@
   "repo": "https://github.com/pexpect/pexpect/issues",
   "home": "https://pexpect.readthedocs.io/",
   "downloads": 134358576,
-  "rank": 253
+  "rank": 250
  },
  {
   "name": "pypdfium2",
@@ -5982,7 +5898,7 @@
   "repo": "https://github.com/pypdfium2-team/pypdfium2",
   "home": "https://github.com/pypdfium2-team/pypdfium2",
   "downloads": 134231773,
-  "rank": 254
+  "rank": 251
  },
  {
   "name": "pytest-timeout",
@@ -6005,7 +5921,7 @@
   "repo": "https://github.com/pytest-dev/pytest-timeout",
   "home": "https://github.com/pytest-dev/pytest-timeout",
   "downloads": 134221060,
-  "rank": 255
+  "rank": 252
  },
  {
   "name": "opentelemetry-exporter-otlp-common",
@@ -6024,7 +5940,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-common",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-common",
   "downloads": 131973557,
-  "rank": 256
+  "rank": 253
  },
  {
   "name": "python-pptx",
@@ -6054,7 +5970,7 @@
   "repo": "https://github.com/scanny/python-pptx/blob/master/HISTORY.rst",
   "home": "https://github.com/scanny/python-pptx",
   "downloads": 131384227,
-  "rank": 257
+  "rank": 254
  },
  {
   "name": "google-api-python-client",
@@ -6081,7 +5997,7 @@
   "repo": "https://github.com/googleapis/google-api-python-client/",
   "home": "https://github.com/googleapis/google-api-python-client/",
   "downloads": 129594710,
-  "rank": 258
+  "rank": 255
  },
  {
   "name": "structlog",
@@ -6109,7 +6025,7 @@
   "repo": "https://github.com/hynek/structlog/blob/main/CHANGELOG.md",
   "home": "",
   "downloads": 129514259,
-  "rank": 259
+  "rank": 256
  },
  {
   "name": "executing",
@@ -6128,7 +6044,7 @@
   "repo": "https://github.com/alexmojaki/executing",
   "home": "https://github.com/alexmojaki/executing",
   "downloads": 128321949,
-  "rank": 260
+  "rank": 257
  },
  {
   "name": "sqlparse",
@@ -6152,7 +6068,7 @@
   "repo": "https://github.com/andialbrecht/sqlparse",
   "home": "",
   "downloads": 126930096,
-  "rank": 261
+  "rank": 258
  },
  {
   "name": "httplib2",
@@ -6176,7 +6092,7 @@
   "repo": "https://github.com/httplib2/httplib2",
   "home": "https://github.com/httplib2/httplib2",
   "downloads": 126866444,
-  "rank": 262
+  "rank": 259
  },
  {
   "name": "fastjsonschema",
@@ -6197,7 +6113,7 @@
   "repo": "https://github.com/horejsek/python-fastjsonschema",
   "home": "https://github.com/horejsek/python-fastjsonschema",
   "downloads": 126295350,
-  "rank": 263
+  "rank": 260
  },
  {
   "name": "gunicorn",
@@ -6225,7 +6141,7 @@
   "repo": "https://github.com/benoitc/gunicorn/issues",
   "home": "https://gunicorn.org",
   "downloads": 125018879,
-  "rank": 264
+  "rank": 261
  },
  {
   "name": "google-auth-httplib2",
@@ -6253,7 +6169,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth-httplib2",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth-httplib2",
   "downloads": 124455461,
-  "rank": 265
+  "rank": 262
  },
  {
   "name": "babel",
@@ -6276,16 +6192,16 @@
   "repo": "https://github.com/python-babel/babel",
   "home": "https://babel.pocoo.org/",
   "downloads": 124355485,
-  "rank": 266
+  "rank": 263
  },
  {
   "name": "tornado",
   "slug": "tornado",
   "summary": "Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.",
-  "version": "6.6.1",
-  "released": "2026-11-09",
+  "version": "6.6.2",
+  "released": "2026-12-02",
   "first_release": "2010-05-18",
-  "n_releases": 91,
+  "n_releases": 92,
   "license": "Apache Software License",
   "python": ">=3.11",
   "deps": 0,
@@ -6295,7 +6211,7 @@
   "repo": "https://github.com/tornadoweb/tornado",
   "home": "http://www.tornadoweb.org/",
   "downloads": 124047778,
-  "rank": 267
+  "rank": 264
  },
  {
   "name": "Markdown",
@@ -6332,7 +6248,7 @@
   "repo": "https://github.com/Python-Markdown/markdown/issues",
   "home": "https://Python-Markdown.github.io/",
   "downloads": 123546233,
-  "rank": 268
+  "rank": 265
  },
  {
   "name": "griffelib",
@@ -6364,7 +6280,7 @@
   "repo": "https://github.com/mkdocstrings/griffe/discussions",
   "home": "https://mkdocstrings.github.io/griffe",
   "downloads": 122973382,
-  "rank": 269
+  "rank": 266
  },
  {
   "name": "opentelemetry-exporter-otlp-proto-grpc",
@@ -6383,7 +6299,7 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-grpc",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-otlp-proto-grpc",
   "downloads": 122457522,
-  "rank": 270
+  "rank": 267
  },
  {
   "name": "brotli",
@@ -6411,7 +6327,7 @@
   "repo": "https://github.com/google/brotli",
   "home": "https://github.com/google/brotli",
   "downloads": 122228063,
-  "rank": 271
+  "rank": 268
  },
  {
   "name": "pytest-json-ctrf",
@@ -6430,7 +6346,7 @@
   "repo": "https://github.com/infopulse/pytest-common-test-report-json",
   "home": "https://github.com/infopulse/pytest-common-test-report-json",
   "downloads": 122054118,
-  "rank": 272
+  "rank": 269
  },
  {
   "name": "tinycss2",
@@ -6456,7 +6372,7 @@
   "repo": "https://github.com/Kozea/tinycss2/releases",
   "home": "https://www.courtbouillon.org/tinycss2",
   "downloads": 121045994,
-  "rank": 273
+  "rank": 270
  },
  {
   "name": "pyzmq",
@@ -6479,7 +6395,7 @@
   "repo": "https://github.com/zeromq/pyzmq",
   "home": "https://pyzmq.readthedocs.org",
   "downloads": 120713701,
-  "rank": 274
+  "rank": 271
  },
  {
   "name": "grpc-google-iam-v1",
@@ -6500,16 +6416,16 @@
   "repo": "https://github.com/googleapis/google-cloud-python",
   "home": "",
   "downloads": 119640067,
-  "rank": 275
+  "rank": 272
  },
  {
   "name": "transformers",
   "slug": "transformers",
   "summary": "Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-  "version": "5.25.0",
-  "released": "2026-12-01",
+  "version": "5.25.1",
+  "released": "2026-12-02",
   "first_release": "2016-08-17",
-  "n_releases": 256,
+  "n_releases": 257,
   "license": "Apache 2.0 License",
   "python": ">=3.11.0",
   "deps": 250,
@@ -6538,7 +6454,7 @@
   "repo": "https://github.com/huggingface/transformers",
   "home": "https://github.com/huggingface/transformers",
   "downloads": 119171867,
-  "rank": 276
+  "rank": 273
  },
  {
   "name": "google-auth-oauthlib",
@@ -6567,7 +6483,7 @@
   "repo": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth-oauthlib",
   "home": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth-oauthlib",
   "downloads": 117902492,
-  "rank": 277
+  "rank": 274
  },
  {
   "name": "ipython",
@@ -6595,7 +6511,7 @@
   "repo": "https://github.com/ipython/ipython",
   "home": "https://ipython.org",
   "downloads": 117710774,
-  "rank": 278
+  "rank": 275
  },
  {
   "name": "jedi",
@@ -6624,35 +6540,7 @@
   "repo": "https://github.com/davidhalter/jedi",
   "home": "https://github.com/davidhalter/jedi",
   "downloads": 117221897,
-  "rank": 279
- },
- {
-  "name": "parso",
-  "slug": "parso",
-  "summary": "A Python Parser",
-  "version": "0.8.7",
-  "released": "2026-05-01",
-  "first_release": "2017-05-20",
-  "n_releases": 30,
-  "license": "MIT License",
-  "python": ">=3.6",
-  "deps": 5,
-  "topics": [
-   "Software Development",
-   "Text Editors",
-   "Utilities"
-  ],
-  "tags": [
-   "Text Editors :: Integrated Development Environments (IDE)"
-  ],
-  "keywords": [
-   "parser",
-   "parsing"
-  ],
-  "repo": "https://github.com/davidhalter/parso",
-  "home": "https://github.com/davidhalter/parso",
-  "downloads": 116405319,
-  "rank": 280
+  "rank": 276
  },
  {
   "name": "opentelemetry-exporter-http-transport",
@@ -6671,16 +6559,16 @@
   "repo": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-http-transport",
   "home": "https://github.com/open-telemetry/opentelemetry-python/tree/main/exporter/opentelemetry-exporter-http-transport",
   "downloads": 115639582,
-  "rank": 281
+  "rank": 277
  },
  {
   "name": "xmltodict",
   "slug": "xmltodict",
   "summary": "Makes working with XML feel like you are working with JSON",
-  "version": "1.0.4",
-  "released": "2026-02-22",
+  "version": "1.0.5",
+  "released": "2026-12-02",
   "first_release": "2012-08-28",
-  "n_releases": 38,
+  "n_releases": 39,
   "license": "MIT",
   "python": ">=3.9",
   "deps": 2,
@@ -6694,7 +6582,7 @@
   "repo": "https://github.com/martinblech/xmltodict",
   "home": "https://github.com/martinblech/xmltodict",
   "downloads": 115064134,
-  "rank": 282
+  "rank": 278
  },
  {
   "name": "asttokens",
@@ -6726,7 +6614,7 @@
   "repo": "https://github.com/gristlabs/asttokens",
   "home": "https://github.com/gristlabs/asttokens",
   "downloads": 114777429,
-  "rank": 283
+  "rank": 279
  },
  {
   "name": "async-timeout",
@@ -6747,7 +6635,7 @@
   "repo": "https://github.com/aio-libs/async-timeout/actions",
   "home": "https://github.com/aio-libs/async-timeout",
   "downloads": 113518703,
-  "rank": 284
+  "rank": 280
  },
  {
   "name": "ast-serialize",
@@ -6768,7 +6656,7 @@
   "repo": "https://github.com/mypyc/ast_serialize",
   "home": "https://github.com/mypyc/ast_serialize",
   "downloads": 113330161,
-  "rank": 285
+  "rank": 281
  },
  {
   "name": "matplotlib-inline",
@@ -6795,7 +6683,7 @@
   "repo": "https://github.com/ipython/matplotlib-inline",
   "home": "https://github.com/ipython/matplotlib-inline",
   "downloads": 110561215,
-  "rank": 286
+  "rank": 282
  },
  {
   "name": "paramiko",
@@ -6819,7 +6707,7 @@
   "repo": "https://github.com/paramiko/paramiko/issues",
   "home": "",
   "downloads": 110115319,
-  "rank": 287
+  "rank": 283
  },
  {
   "name": "black",
@@ -6850,7 +6738,7 @@
   "repo": "https://github.com/psf/black/blob/main/CHANGES.md",
   "home": "",
   "downloads": 109985700,
-  "rank": 288
+  "rank": 284
  },
  {
   "name": "watchdog",
@@ -6886,7 +6774,7 @@
   "repo": "https://github.com/gorakhargosh/watchdog/blob/master/changelog.rst",
   "home": "https://github.com/gorakhargosh/watchdog",
   "downloads": 109614266,
-  "rank": 289
+  "rank": 285
  },
  {
   "name": "azure-storage-blob",
@@ -6908,7 +6796,7 @@
   "repo": "https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/storage/azure-storage-blob",
   "home": "https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/storage/azure-storage-blob",
   "downloads": 109565015,
-  "rank": 290
+  "rank": 286
  },
  {
   "name": "pure-eval",
@@ -6927,7 +6815,7 @@
   "repo": "http://github.com/alexmojaki/pure_eval",
   "home": "http://github.com/alexmojaki/pure_eval",
   "downloads": 108967815,
-  "rank": 291
+  "rank": 287
  },
  {
   "name": "reportlab",
@@ -6952,7 +6840,7 @@
   "repo": "",
   "home": "https://www.reportlab.com/",
   "downloads": 108285331,
-  "rank": 292
+  "rank": 288
  },
  {
   "name": "snowflake-connector-python",
@@ -6982,16 +6870,16 @@
   "repo": "https://github.com/snowflakedb/drivers/issues",
   "home": "https://github.com/snowflakedb/drivers",
   "downloads": 107436544,
-  "rank": 293
+  "rank": 289
  },
  {
   "name": "litellm",
   "slug": "litellm",
   "summary": "Library to easily interface with LLM API providers",
-  "version": "1.112.0",
-  "released": "2026-12-01",
+  "version": "1.112.1",
+  "released": "2026-12-02",
   "first_release": "2023-07-27",
-  "n_releases": 954,
+  "n_releases": 957,
   "license": "MIT",
   "python": "<3.16,>=3.10",
   "deps": 129,
@@ -7001,7 +6889,7 @@
   "repo": "https://github.com/BerriAI/litellm",
   "home": "https://litellm.ai",
   "downloads": 106681449,
-  "rank": 294
+  "rank": 290
  },
  {
   "name": "CacheControl",
@@ -7029,7 +6917,7 @@
   "repo": "https://github.com/psf/cachecontrol/issues",
   "home": "https://pypi.org/project/CacheControl/",
   "downloads": 106410074,
-  "rank": 295
+  "rank": 291
  },
  {
   "name": "stack-data",
@@ -7052,7 +6940,7 @@
   "repo": "http://github.com/alexmojaki/stack_data",
   "home": "http://github.com/alexmojaki/stack_data",
   "downloads": 106036377,
-  "rank": 296
+  "rank": 292
  },
  {
   "name": "beartype",
@@ -7081,7 +6969,7 @@
   "repo": "https://github.com/beartype/beartype/discussions",
   "home": "",
   "downloads": 106033598,
-  "rank": 297
+  "rank": 293
  },
  {
   "name": "aioitertools",
@@ -7102,7 +6990,7 @@
   "repo": "https://github.com/omnilib/aioitertools",
   "home": "",
   "downloads": 105439928,
-  "rank": 298
+  "rank": 294
  },
  {
   "name": "pyee",
@@ -7132,7 +7020,7 @@
   "repo": "https://github.com/jfhbrook/pyee",
   "home": "",
   "downloads": 104037714,
-  "rank": 299
+  "rank": 295
  },
  {
   "name": "python-json-logger",
@@ -7141,7 +7029,7 @@
   "version": "4.2.0",
   "released": "2026-08-15",
   "first_release": "2013-02-25",
-  "n_releases": 42,
+  "n_releases": 43,
   "license": "BSD-2-Clause",
   "python": ">=3.10",
   "deps": 0,
@@ -7155,6 +7043,6 @@
   "repo": "https://github.com/nhairs/python-json-logger",
   "home": "https://nhairs.github.io/python-json-logger",
   "downloads": 103742214,
-  "rank": 300
+  "rank": 296
  }
 ]
